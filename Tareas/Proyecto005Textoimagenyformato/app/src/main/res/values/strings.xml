@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Proyecto 006. Saludo con boton</string>
+    <string name="b_saludar_saludar">Saludar</string>
+    <string name="tv_saludo_hola">Hola amig@s, bienvenid@s al curso de Android Studio</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Los dias de la semana de Hector</string>
+    <string name="Lunes">Lundi</string>
+    <string name="Martes">Mardi</string>
+    <string name="Miercoles">Mercredi</string>
+    <string name="Jueves">Jeudi</string>
+    <string name="Viernes">Vendredi</string>
+    <string name="Sabado">Samedi</string>
+    <string name="Domingo">Dimanche</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Proyecto001ConstraintLayoutAndroidXJetPack" parent="Theme.AppCompat">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+             <item name="android:background">@color/pistachio</item>
+    </style>
+
+    <style name="Theme.Proyecto001ConstraintLayoutAndroidXJetPack" parent="Base.Theme.Proyecto001ConstraintLayoutAndroidXJetPack" />
+</resources>

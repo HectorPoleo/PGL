@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Calculadora1</string>
+    <string name="PrimerNumero">Primer Numero</string>
+    <string name="SegundoNumero">Segundo numero</string>
+    <string name="Primernumero">Primernumero</string>
+    <string name="Sumar">Sumar</string>
+    <string name="Resultado">Resultado</string>
+    <string name="restar">Restar</string>
+    <string name="multiplicar">Multiplicar</string>
+    <string name="dividir">Dividir</string>
+</resources>

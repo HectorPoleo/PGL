@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Proyecto 002. Campo de texto y boton usando @string</string>
+    <string name="escribe_tu_mensaje">et_mensaje_escribe</string>
+    <string name="b_enviar_enviar">Enviar</string>
+</resources>

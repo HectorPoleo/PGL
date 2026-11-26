@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CheckBox</string>
+    <string name="cb_manzana">Manzana</string>
+    <string name="cb_naranja">Naranja</string>
+    <string name="cb_pera">Pera</string>
+    <string name="b_comer">Comer</string>
+    <string name="cb_fresa">Fresa</string>
+</resources>
